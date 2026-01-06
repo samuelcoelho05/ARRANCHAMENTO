@@ -1,0 +1,23 @@
+administrador - SAMUEL COELHO | 2
+
+furriel 1 ano - ALUNO ALFA
+furriel 2 ano - SAMUEL COELHO
+furriel 3 ano - ALUNO BRAVO
+furriel 4 ano - ALUNO CHARLIE
+
+1 ano:
+3pelotao - ALUNO ALFA | ALUNO B | ALUNO C
+4pelotao - ALUNO D | ALUNO E
+5pelotao - ALUNO F | ALUNO G
+
+2ano:
+1pelotao - SAMUEL COELHO | ALUNO H
+2pelotao - ALUNO I | ALUNO J
+
+3ano:
+1pelotao - ALUNO K
+2pelotao - ALUNO L
+
+4ano:
+1pelotao - ALUNO M
+2pelotao - ALUNO N
